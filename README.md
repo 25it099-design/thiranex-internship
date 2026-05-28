@@ -1,23 +1,18 @@
-# Secure Login System
+# Vulnerability Scanner
 
-A secure login web application built using Flask and SQLite.
+A simple Python-based vulnerability scanner that detects open ports and identifies possible security risks.
 
 ## Features
-- User Registration
-- User Login
-- Password Hashing using bcrypt
-- SQL Injection Protection
-- Session Management
-- Logout Feature
+- Scans common ports
+- Detects open services
+- Generates vulnerability report
+- Highlights insecure ports
 
 ## Technologies Used
 - Python
-- Flask
-- SQLite
-- Flask-Bcrypt
+- Socket Programming
 
-## Run Project
+## How to Run
 
 ```bash
-pip install -r requirements.txt
-python app.py
+python vulnerability_scanner.py

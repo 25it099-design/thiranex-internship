@@ -1,19 +1,23 @@
-# Password Strength Analyzer
+# Secure Login System
 
-A simple Python tool to analyze password strength.
+A secure login web application built using Flask and SQLite.
 
 ## Features
-- Checks password length
-- Detects uppercase and lowercase letters
-- Detects numbers and special characters
-- Suggests improvements for weak passwords
-- Prevents common password usage
+- User Registration
+- User Login
+- Password Hashing using bcrypt
+- SQL Injection Protection
+- Session Management
+- Logout Feature
 
 ## Technologies Used
 - Python
-- Regular Expressions
+- Flask
+- SQLite
+- Flask-Bcrypt
 
-## How to Run
+## Run Project
 
 ```bash
-python password_analyzer.py
+pip install -r requirements.txt
+python app.py
